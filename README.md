@@ -1,17 +1,19 @@
 <picture>
   <source media="(max-width: 640px)" srcset="vorschau/patientenpfad-mobil-titelbild.png">
-  <img src="vorschau/patientenpfad-titelbild.png" width="100%" alt="Ambulanter Patientenpfad. 55 Schritte in der ambulanten Versorgung.">
+  <img src="vorschau/patientenpfad-titelbild.png" width="100%" alt="Ambulante Patientenpfade">
 </picture>
-
-<p align="center">
-  <a href="https://timofrank.github.io/ambulante-prozesskarte/"><img src="vorschau/karte-oeffnen.svg" width="244" alt="Interaktive Karte öffnen"></a>
-</p>
 
 Ambulante Versorgung beginnt oft schon mit dem ersten Anruf. Vor dem Praxisbesuch klären Patientinnen und Patienten mit dem Praxisteam, wie dringend ihr Anliegen ist und was sie zum Termin mitbringen sollen. In der Praxis folgen je nach Bedarf Beratung, Untersuchung oder Behandlung. Auch nach dem Besuch geht die Versorgung weiter, etwa wenn die Hausarztpraxis einen Befund mit der Patientin bespricht oder mit einer Facharztpraxis die Weiterbehandlung abstimmt.
 
-Die Prozesskarte führt 55 ausgewählte Versorgungsschritte in einer Übersicht zusammen. Sie zeigt, wer welche Aufgabe übernimmt, wo Informationen entstehen und wer sie als Nächstes braucht. So lassen sich Abläufe vergleichen und Übergaben erkennen, an denen Praxen, Labore oder Apotheken aufeinander angewiesen sind.
-
 ## Einblick in die Karte
+
+<p>
+  <a href="https://timofrank.github.io/ambulante-prozesskarte/"><picture>
+    <source media="(max-width: 640px)" srcset="vorschau/karte-oeffnen.svg 1.3x">
+    <img src="vorschau/karte-oeffnen.svg" align="right" alt="Interaktive Karte öffnen">
+  </picture></a>
+  Die Prozesskarte führt 55 ausgewählte Versorgungsschritte in einer Übersicht zusammen. Sie zeigt, wer welche Aufgabe übernimmt, wo Informationen entstehen und wer sie als Nächstes braucht. So lassen sich Abläufe vergleichen und Übergaben erkennen, an denen Praxen, Labore oder Apotheken aufeinander angewiesen sind.
+</p>
 
 [![Browserfenster mit den Filtern der Prozesskarte. Zur Suche nach Labor sind unter anderem das Sichten von Vorbefunden und der Laborauftrag zu sehen.](vorschau/labor.png)](https://timofrank.github.io/ambulante-prozesskarte/?suche=Labor)
 

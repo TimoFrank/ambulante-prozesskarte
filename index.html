@@ -3,22 +3,21 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ambulanter Patientenpfad | Interaktive Prozesskarte</title>
-  <meta name="description" content="Die interaktive Karte zeigt 55 Schritte der ambulanten Versorgung. Vom ersten Anruf bis zur Nachsorge wird sichtbar, wer bei Terminen, Befunden und Rezepten welche Aufgabe übernimmt.">
+  <title>Ambulante Patientenpfade | Interaktive Prozesskarte</title>
+  <meta name="description" content="55 Schritte vom ersten Praxiskontakt bis zur Nachsorge.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="de_DE">
-  <meta property="og:site_name" content="Versorgungsprozesse">
-  <meta property="og:title" content="Ambulanter Patientenpfad | Interaktive Prozesskarte">
-  <meta property="og:description" content="Die interaktive Karte zeigt 55 Schritte der ambulanten Versorgung. Vom ersten Anruf bis zur Nachsorge wird sichtbar, wer bei Terminen, Befunden und Rezepten welche Aufgabe übernimmt.">
+  <meta property="og:title" content="Ambulante Patientenpfade">
+  <meta property="og:description" content="55 Schritte vom ersten Praxiskontakt bis zur Nachsorge.">
   <meta property="og:url" content="https://timofrank.github.io/ambulante-prozesskarte/">
-  <meta property="og:image" content="https://timofrank.github.io/ambulante-prozesskarte/vorschau/linkvorschau.png">
+  <meta property="og:image" content="https://timofrank.github.io/ambulante-prozesskarte/vorschau/linkvorschau.png?v=2">
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1280">
   <meta property="og:image:height" content="640">
-  <meta property="og:image:alt" content="Ambulanter Patientenpfad. Das Faltplan-Logo steht über dem Titel der interaktiven Karte zu 55 Schritten der ambulanten Versorgung.">
+  <meta property="og:image:alt" content="Faltplan mit dem Titel „Ambulante Patientenpfade“.">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="https://timofrank.github.io/ambulante-prozesskarte/vorschau/linkvorschau.png">
-  <meta name="twitter:image:alt" content="Ambulanter Patientenpfad. Das Faltplan-Logo steht über dem Titel der interaktiven Karte zu 55 Schritten der ambulanten Versorgung.">
+  <meta name="twitter:image" content="https://timofrank.github.io/ambulante-prozesskarte/vorschau/linkvorschau.png?v=2">
+  <meta name="twitter:image:alt" content="Faltplan mit dem Titel „Ambulante Patientenpfade“.">
   <!-- Viewer adapted from patientenpfad_interaktiv.html, Copyright (c) 2026 oeme, EUPL-1.2-or-later.
        Upstream: https://github.com/oeme-github/INA-ePA-und-Patientenportale/tree/c2d411a2d262611ec3d6323689960f9d5f7e6235
        Modified 2026-11-19 for Versorgungsprozesse. See LICENSE in this directory. -->
@@ -795,7 +794,7 @@
 </head>
 <body>
   <header class="page-header">
-    <h1>Ambulanter Patientenpfad | Interaktive Prozesskarte</h1>
+    <h1>Ambulante Patientenpfade | Interaktive Prozesskarte</h1>
     <p class="header-meta"><span>Akteur × Prozess → Datenobjekt</span><span id="model-size"></span><span id="room-count"></span><span>Arbeitsfassung V1</span><a href="https://oeme-github.github.io/INA-ePA-und-Patientenportale/patientenpfad_interaktiv.html" target="_blank" rel="noopener">Vorlage des AK Patientenportale ↗</a></p>
     <p class="scope-note">Vom ersten Kontakt bis zur Nachsorge. Welche Informationen entstehen in der ambulanten Versorgung, wer arbeitet damit und wohin werden sie weitergegeben?</p>
     <details class="scope-details"><summary>Einordnung und Quellen der Prozesskarte</summary>
@@ -1106,7 +1105,7 @@
       const visible = visibleSteps();
       const keys = new Set(visible.flatMap(step => step.quellen));
       const sources = Object.fromEntries([...keys].map(key => [key, QUELLEN[key]]));
-      const payload = {titel: 'Ambulanter Patientenpfad', version: 'V1', stand: '2026-11-19', schemaVersion: 2, phasen: phases, datenorte: rooms, operationen: operations, prozesse: visible, quellen: sources};
+      const payload = {titel: 'Ambulante Patientenpfade', version: 'V1', stand: '2026-11-19', schemaVersion: 2, phasen: phases, datenorte: rooms, operationen: operations, prozesse: visible, quellen: sources};
       downloadFile('Ambulanter-Patientenpfad-V1.json', JSON.stringify(payload, null, 2), 'application/json;charset=utf-8');
     }
 
