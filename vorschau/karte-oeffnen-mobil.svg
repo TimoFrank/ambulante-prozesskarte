@@ -1,10 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="128" height="44" viewBox="0 0 128 44" role="img" aria-labelledby="title">
+<svg xmlns="http://www.w3.org/2000/svg" width="94" height="44" viewBox="0 0 94 44" role="img" aria-labelledby="title">
   <title id="title">Interaktive Karte öffnen</title>
-  <rect x=".5" y=".5" width="127" height="43" rx="10" fill="#133b68" stroke="#5a91ba"/>
+  <rect x=".5" y=".5" width="93" height="43" rx="10" fill="#133b68" stroke="#5a91ba"/>
   <g fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">
-    <text x="12" y="18">Interaktive</text>
-    <text x="12" y="34">Karte öffnen</text>
+    <text x="9" y="18">Interaktive</text>
+    <text x="9" y="34">Karte öffnen</text>
   </g>
-  <circle cx="108" cy="22" r="11" fill="#22537f"/>
-  <path d="M103.5 22h9m-3.5-3.5L112.5 22l-3.5 3.5" fill="none" stroke="#bce9ff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M76 14h9m-3.5-3.5L85 14l-3.5 3.5" fill="none" stroke="#bce9ff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
