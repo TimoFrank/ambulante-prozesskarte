@@ -9,10 +9,10 @@ Ambulante Versorgung beginnt oft schon mit dem ersten Anruf. Vor dem Praxisbesuc
 
 <p>
   <a href="https://timofrank.github.io/ambulante-prozesskarte/"><picture>
-    <source media="(max-width: 640px)" srcset="vorschau/karte-oeffnen.svg 1.3x">
+    <source media="(max-width: 640px)" srcset="vorschau/karte-oeffnen-mobil.svg">
     <img src="vorschau/karte-oeffnen.svg" align="right" alt="Interaktive Karte öffnen">
   </picture></a>
-  Die Prozesskarte führt 55 ausgewählte Versorgungsschritte in einer Übersicht zusammen. Sie zeigt, wer welche Aufgabe übernimmt, wo Informationen entstehen und wer sie als Nächstes braucht. So lassen sich Abläufe vergleichen und Übergaben erkennen, an denen Praxen, Labore oder Apotheken aufeinander angewiesen sind.
+  Die Karte führt 55 ausgewählte Versorgungsschritte zusammen. Sie zeigt, wer welche Aufgabe übernimmt, wo Informationen entstehen und wer sie als Nächstes braucht. So lassen sich Abläufe vergleichen und Übergaben erkennen, an denen Praxen, Labore oder Apotheken aufeinander angewiesen sind.
 </p>
 
 [![Browserfenster mit den Filtern der Prozesskarte. Zur Suche nach Labor sind unter anderem das Sichten von Vorbefunden und der Laborauftrag zu sehen.](vorschau/labor.png)](https://timofrank.github.io/ambulante-prozesskarte/?suche=Labor)
