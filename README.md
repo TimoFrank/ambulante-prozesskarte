@@ -3,7 +3,9 @@
   <img src="vorschau/patientenpfad-titelbild.png" width="100%" alt="Ambulanter Patientenpfad. 55 Schritte in der ambulanten Versorgung.">
 </picture>
 
-<h2 align="center"><a href="https://timofrank.github.io/ambulante-prozesskarte/">Interaktive Karte öffnen ↗</a></h2>
+<p align="center">
+  <a href="https://timofrank.github.io/ambulante-prozesskarte/"><img src="vorschau/karte-oeffnen.svg" width="244" alt="Interaktive Karte öffnen"></a>
+</p>
 
 Ambulante Versorgung beginnt oft schon mit dem ersten Anruf. Vor dem Praxisbesuch klären Patientinnen und Patienten mit dem Praxisteam, wie dringend ihr Anliegen ist und was sie zum Termin mitbringen sollen. In der Praxis folgen je nach Bedarf Beratung, Untersuchung oder Behandlung. Auch nach dem Besuch geht die Versorgung weiter, etwa wenn die Hausarztpraxis einen Befund mit der Patientin bespricht oder mit einer Facharztpraxis die Weiterbehandlung abstimmt.
 
